@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@theme {
+  --color-brown: #3B2118;
+  --color-cream: #F5E9D8;
+  --color-gold: #C69C6D;
+  --font-display: "Playfair Display", serif;
+  --font-body: "Poppins", sans-serif;
+}
+html { background: #3B2118; }
+body { font-family: var(--font-body); color: #F5E9D8; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+@keyframes stepin { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.step-in { animation: stepin .55s cubic-bezier(.2,.7,.2,1) both; }
+@media (prefers-reduced-motion: reduce) { .step-in { animation: none; } }
